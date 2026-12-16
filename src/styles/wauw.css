@@ -488,7 +488,7 @@ article h3{font-size:22px !important;hyphens:auto;overflow-wrap:break-word}
 .zh-feitbalk > * + *{border-left:1px dashed rgba(255,255,255,0.28)}
 @media (max-width:900px){.zh-feitbalk{grid-template-columns:minmax(0,1fr) !important}.zh-feitbalk > * + *{border-left:0;border-top:1px dashed rgba(255,255,255,0.28)}.zh-feitbalk > *{padding:20px 24px !important}}
 .zh-logo-nieuw{display:block;line-height:0}
-@media (max-width:600px){.zh-logo-nieuw{width:48px !important}}
+@media (max-width:600px){.zh-logo-nieuw{width:64px !important}}
 .zh-l2-anim .zh-l2-g,.zh-l2-anim .zh-l2-t,.zh-l2-anim .zh-l2-y{animation:zh-l2-in .26s cubic-bezier(.2,.7,.2,1) both}
 .zh-l2-anim .zh-l2-g{animation-delay:.12s}.zh-l2-anim .zh-l2-t{animation-delay:.24s}.zh-l2-anim .zh-l2-y{animation-delay:.36s}
 .zh-l2-anim .zh-l2-s{animation:zh-l2-boog .6s cubic-bezier(.45,0,.2,1) .5s both}
