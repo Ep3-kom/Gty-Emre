@@ -1,11 +1,12 @@
 ---
-// Officieel GTY-logo (GTY_Logo_Zwart.svg / GTY_Logo_Wit.svg).
-const { wit = false, breedte = '72px', animatie = false } = Astro.props;
-const kleur = wit ? '#FFFFFF' : '#231F20';
+// Officieel GTY-woordmerk uit het merkpakket (01_Logo/Woordmerk/GTY_Woordmerk_Zwart.svg / _Wit.svg).
+// Altijd één kleur: Inkt #161314 of wit. Kleinste maat volgens de merkgids: 90px breed.
+const { wit = false, breedte = '96px', animatie = false } = Astro.props;
+const kleur = wit ? '#FFFFFF' : '#161314';
 ---
 <a href="/" aria-label="GTY, naar de homepage" style="display:inline-flex;align-items:center;text-decoration:none;line-height:0">
   <span class:list={['zh-logo-nieuw', animatie && 'zh-l2-anim']} style={`width:${breedte}`}>
-    <svg class="zh-l2" viewBox="0 0 430.9 166.9" width="100%" aria-hidden="true" focusable="false" style="display:block;height:auto"><path class="zh-l2-g" fill={kleur} d="M84.5,67.1v35.2h34.6l-27.4,27.4h-8.4c-25.4,0-46.1-20.7-46.1-46.2s20.7-46.1,46.1-46.1h56V0h-56C37.4,0,0,37.6,0,83.5s37.4,83.4,83.3,83.4h31.9l32.8-32.8.3,32.8h33.8v-99.8h-97.6Z"></path><polygon class="zh-l2-t" fill={kleur} points="383.8 0 350.5 64 317.1 0 154 0 154 37.4 211.8 37.4 211.8 166.9 252.9 166.9 252.9 37.4 291.6 37.4 329.5 101.2 329.5 166.9 371.4 166.9 371.4 100.9 430.9 0 383.8 0"></polygon></svg>
+    <svg class="zh-l2" viewBox="0 0 2630.1 784.4" width="100%" aria-hidden="true" focusable="false" style="display:block;height:auto"><path class="zh-l2-g" fill={kleur} d="M659.94 534.2H479.6V372.6H883.4V767.2H720.6L710.16 676.58Q708.2 678.7 706.2 680.8Q660.2 729 590.5 756.7Q520.8 784.4 426.4 784.4Q339 784.4 261.8 759Q184.6 733.6 125.7 683.9Q66.8 634.2 33.4 561Q0 487.8 0 392.2Q0 296.6 33.5 223.4Q67 150.2 127.2 100.5Q187.4 50.8 266.8 25.4Q346.2 0 439 0Q566 0 657.3 38.3Q748.6 76.6 804.4 143.2Q860.2 209.8 877 297H643Q633.6 264 605.1 240.6Q576.6 217.2 534.8 204.6Q493 192 440.4 192Q376.4 192 329.9 214.1Q283.4 236.2 258.3 280.4Q233.2 324.6 233.2 392.2Q233.2 460.6 260.9 506.6Q288.6 552.6 340 575.2Q391.4 597.8 461.6 597.8Q529.6 597.8 582 580.2Q629.27 564.32 659.94 534.2Z"></path><path class="zh-l2-t" fill={kleur} d="M1729.4 17.2V224.4H1451.4V767.2H1218.6V224.4H940.6V17.2H1729.4Z"></path><path class="zh-l2-y" fill={kleur} d="M2180.1 767.2H1908.6L2358.6 17.2H2630.1L2180.1 767.2ZM2052.1 17.2 2186.4 241 2050.6 467.2 1780.6 17.2H2052.1Z"></path></svg>
     <span class="gty-sr">GTY</span>
   </span>
 </a>
